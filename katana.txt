@@ -1,0 +1,10 @@
+K01 https://app.mercury.test/products?id=12
+K02 https://app.mercury.test/orders?order_id=501
+K03 https://app.mercury.test/preview?url=ASSET_A
+K04 https://app.mercury.test/profile
+K05 https://app.mercury.test/logout
+K06 https://api.mercury.test/v1/invoices?invoice_id=7002
+K07 https://app.mercury.test/password/reset?token=REDACTED
+K08 https://app.mercury.test/assets/logo.png
+K09 https://app.mercury.test.external.invalid/orders?id=1
+K10 https://app.mercury.test/search?q=notebook

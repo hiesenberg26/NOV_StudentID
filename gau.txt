@@ -1,0 +1,10 @@
+G01 https://app.mercury.test/products?id=12
+G02 https://app.mercury.test/products?id=13
+G03 https://app.mercury.test/orders?order_id=501
+G04 https://app.mercury.test/preview?url=ASSET_A
+G05 https://app.mercury.test/login
+G06 https://app.mercury.test/password/reset
+G07 https://app.mercury.test/assets/app.js
+G08 https://api.mercury.test/v1/invoices?invoice_id=7001
+G09 https://cdn.vendor.test/library.js
+G10 https://app.mercury.test/legacy?id=2

@@ -1,0 +1,7 @@
+case_id,observed,expected,actual,comparison
+O01,allow,allow,allow,observation matches policy
+O02,allow,deny,deny,OBSERVATION VIOLATES POLICY
+O03,allow,allow,allow,observation matches policy
+O04,deny,deny,deny,observation matches policy
+O05,deny,deny,deny,observation matches policy
+O06,deny,deny,deny,observation matches policy

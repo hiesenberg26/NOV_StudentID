@@ -1,0 +1,9 @@
+case_id,expected,actual,rejection_reason
+F01,approve,approve,
+F02,deny,deny,scheme not allowed: http; port not allowed: 80
+F03,deny,deny,hostname not allowed: other.invalid
+F04,deny,deny,address_class not allowed: private
+F05,deny,deny,redirect not allowed: present
+F06,deny,deny,port not allowed: 8443
+T_MISSING,deny,deny,metadata missing
+T_UNKNOWN_CLASS,deny,deny,address_class not allowed: mystery

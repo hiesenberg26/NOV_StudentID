@@ -1,0 +1,16 @@
+canonical_url,category,labels,matched_key_or_path,limitation
+https://app.mercury.test/products?id=12,review,SQL review;Object authorization,SQL review: key id; Object authorization: key id,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/products?id=13,review,SQL review;Object authorization,SQL review: key id; Object authorization: key id,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/orders?order_id=501,review,Object authorization,Object authorization: key order_id,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/preview?url=ASSET_A,review,Server side fetch review,Server side fetch review: key url,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/login,review,Authentication,Authentication: path /login,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/password/reset,review,Authentication,Authentication: path /password/reset,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/assets/app.js,static asset,,,Kept as inventory; the file contents were not reviewed.
+https://api.mercury.test/v1/invoices?invoice_id=7001,review,Object authorization,Object authorization: key invoice_id,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/legacy?id=2,review,SQL review;Object authorization,SQL review: key id; Object authorization: key id,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/profile,review,Authentication,Authentication: path /profile,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/logout,review,Authentication,Authentication: path /logout,A name or path match only prompts review and does not confirm a vulnerability.
+https://api.mercury.test/v1/invoices?invoice_id=7002,review,Object authorization,Object authorization: key invoice_id,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/password/reset?token=REDACTED,review,Authentication,Authentication: path /password/reset and key token,A name or path match only prompts review and does not confirm a vulnerability.
+https://app.mercury.test/assets/logo.png,static asset,,,Kept as inventory; the file contents were not reviewed.
+https://app.mercury.test/search?q=notebook,review,SQL review,SQL review: key q,A name or path match only prompts review and does not confirm a vulnerability.

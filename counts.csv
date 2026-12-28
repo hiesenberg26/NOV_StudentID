@@ -1,0 +1,12 @@
+measure,count
+raw lines,20
+approved raw lines,18
+excluded raw lines,2
+unique approved URLs,15
+static asset URLs,2
+labelled URLs,13
+sum of category counts,16
+SQL review,4
+Object authorization,6
+Server side fetch review,1
+Authentication,5

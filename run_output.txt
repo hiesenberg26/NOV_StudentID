@@ -1,0 +1,44 @@
+== urls.py ==
+measure: count
+raw lines: 20
+approved raw lines: 18
+excluded raw lines: 2
+unique approved URLs: 15
+static asset URLs: 2
+labelled URLs: 13
+sum of category counts: 16
+SQL review: 4
+Object authorization: 6
+Server side fetch review: 1
+Authentication: 5
+
+== product_query.py ==
+CHECK 1 valid id '12': PASS, returned (12, 'notebook')
+CHECK 2 invalid id 'abc': PASS, rejected before query: id must be a positive integer
+
+== object_policy.py ==
+O01 | allow | allow | allow | observation matches policy
+O02 | allow | deny | deny | OBSERVATION VIOLATES POLICY
+O03 | allow | allow | allow | observation matches policy
+O04 | deny | deny | deny | observation matches policy
+O05 | deny | deny | deny | observation matches policy
+O06 | deny | deny | deny | observation matches policy
+
+== fetch_policy.py ==
+F01 | approve | approve | 
+F02 | deny | deny | scheme not allowed: http; port not allowed: 80
+F03 | deny | deny | hostname not allowed: other.invalid
+F04 | deny | deny | address_class not allowed: private
+F05 | deny | deny | redirect not allowed: present
+F06 | deny | deny | port not allowed: 8443
+T_MISSING | deny | deny | metadata missing
+T_UNKNOWN_CLASS | deny | deny | address_class not allowed: mystery
+
+== auth_model.py ==
+A01 | fresh session; S0 invalid | new=S_NEW1; S0 valid=False | no
+A02 | S1 invalid | S1 valid=False | no
+A03 | accept; mark used | accepted=True; used=True | yes
+A04 | reject reused token | accepted=False; used=True | no
+A05 | reject expired token | accepted=False; used=False | no
+A06 | same generic 401 for both | known=(401, 'Invalid username or password'); unknown=(401, 'Invalid username or password') | yes
+

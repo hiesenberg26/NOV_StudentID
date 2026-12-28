@@ -1,0 +1,7 @@
+case_id,expected,actual_local_result,observation_meets_policy
+A01,fresh session; S0 invalid,new=S_NEW1; S0 valid=False,no
+A02,S1 invalid,S1 valid=False,no
+A03,accept; mark used,accepted=True; used=True,yes
+A04,reject reused token,accepted=False; used=True,no
+A05,reject expired token,accepted=False; used=False,no
+A06,same generic 401 for both,"known=(401, 'Invalid username or password'); unknown=(401, 'Invalid username or password')",yes
